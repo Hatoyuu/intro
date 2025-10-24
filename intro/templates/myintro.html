@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ name }}のプロフィール</title>
+    <style>ul{list-style-type: none;
+    padding:0;
+    margin:0}
+    body{background-color:aliceblue;}</style>
+</head>
+<body>
+    <h1>{{ name }}のプロフィール</h1>
+    <h3>出身地</h3>
+    <ul>
+        <li>{{house}}</li>
+    </ul>
+    <h3>生年月日</h3>
+    <ul>
+        <li>{{birth}}</li>
+    </ul>
+
+
+    <h3>好きなもの</h3>
+    <ul>
+        {% for h in likes %}
+        <li>{{ h }}</li>
+        {% endfor %}
+    </ul>
+    <img src="static/天一.png" alt ="画像がうまく表示されません" width="200">
+</body>
+</html>
